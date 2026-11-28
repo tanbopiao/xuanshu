@@ -1,6 +1,6 @@
 # 玄枢（xuanshu）— hyper 收编版
 
-> 原项目：[vercel/hyper](https://github.com/vercel/hyper)（0★）· A terminal built on web technologies。
+> 原项目：[vercel/hyper](https://github.com/vercel/hyper)（44,741★）· A terminal built on web technologies。
 
 本仓为上游归档后的收编存档与社区延续版：代码底层不做重写、接口冻结，原版 README 完整存档于 [docs/README-upstream.md](docs/README-upstream.md)。
 
