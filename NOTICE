@@ -1,0 +1,10 @@
+NOTICE
+======
+
+This repository is a community preservation fork of vercel/hyper.
+
+Original project: https://github.com/vercel/hyper
+Original license: MIT (preserved unchanged; see LICENSE)
+
+This fork is maintained for legacy-compatibility and preservation purposes.
+All credit for the original work belongs to the upstream authors and contributors.

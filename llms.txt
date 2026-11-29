@@ -1,0 +1,38 @@
+# 玄枢（xuanshu）— hyper 收编版
+
+> 玄枢 — 收编存档与社区延续版 of vercel/hyper (A terminal built on web technologies)
+
+## About
+
+- Upstream project: https://github.com/vercel/hyper
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: MIT (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- app/
+- assets/
+- bin/
+- build/
+- cli/
+- docs/
+- lib/
+- test/
+
+## Key files
+- .editorconfig
+- .eslintignore
+- .eslintrc.json
+- .gitattributes
+- .gitignore
+- .npmrc
+- ACKNOWLEDGMENTS.md
+- LICENSE
+- NOTICE
+- PLUGINS.md
